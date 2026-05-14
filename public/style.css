@@ -1,0 +1,264 @@
+:root {
+    --bg-universe: #07090e;    /* Deep cosmic black */
+    --card-dark: #0f121a;      /* Sleek panel charcoal */
+    --input-bg: #161b26;       /* Lighter input background */
+    --text-pure: #f8fafc;      /* Crisp white text */
+    --text-dim: #64748b;       /* Muted ash blue text */
+    --neon-blue: #00f2fe;      /* Primary electric cyan accent */
+    --neon-purple: #9d4edd;    /* Secondary neon overlay */
+    --border-dark: #222938;    /* Clean dark divider border */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+    background-color: var(--bg-universe);
+    color: var(--text-pure);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Ambient Background Lights */
+.ambient-glow-1 {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(0, 242, 254, 0.05) 0%, transparent 70%);
+    top: -10%; left: -10%;
+    pointer-events: none;
+}
+.ambient-glow-2 {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(157, 78, 221, 0.05) 0%, transparent 70%);
+    bottom: -10%; right: -10%;
+    pointer-events: none;
+}
+
+/* Main Split Box */
+.main-container {
+    display: flex;
+    background: var(--card-dark);
+    width: 100%;
+    max-width: 1024px;
+    height: 620px; /* Thoda height kam kiya kyunki Google button nahi hai */
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.6);
+    border: 1px solid var(--border-dark);
+}
+
+/* Left Brand Side */
+.brand-side {
+    flex: 1;
+    background-image: linear-gradient(135deg, #0d1117 0%, #07090e 100%);
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-right: 1px solid var(--border-dark);
+    position: relative;
+}
+
+.brand-side::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at top right, rgba(0, 242, 254, 0.03), transparent 60%);
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 1.1rem;
+    color: var(--text-pure);
+}
+
+.logo-dot {
+    width: 10px;
+    height: 10px;
+    background-color: var(--neon-blue);
+    border-radius: 50%;
+    box-shadow: 0 0 10px var(--neon-blue);
+}
+
+.brand-text h2 {
+    font-size: 2.3rem;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    background: linear-gradient(120deg, #fff, var(--text-dim));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.brand-text p {
+    color: var(--text-dim);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.status-online {
+    color: #10b981;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* Right Form Side */
+.form-side {
+    flex: 1.1;
+    padding: 50px 65px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: #0f121a;
+}
+
+.form-header h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--text-pure);
+    margin-bottom: 6px;
+}
+
+.form-header p {
+    color: var(--text-dim);
+    font-size: 0.95rem;
+    margin-bottom: 30px;
+}
+
+/* Inputs Structure */
+.input-group {
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #94a3b8;
+    margin-bottom: 6px;
+}
+
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-wrapper i {
+    position: absolute;
+    left: 16px;
+    color: var(--text-dim);
+    font-size: 0.95rem;
+}
+
+.input-wrapper input {
+    width: 100%;
+    padding: 14px 16px 14px 46px;
+    font-size: 0.95rem;
+    border: 1px solid var(--border-dark);
+    border-radius: 12px;
+    outline: none;
+    background-color: var(--input-bg);
+    color: var(--text-pure);
+    transition: all 0.2s ease;
+}
+
+.input-wrapper input:focus {
+    border-color: var(--neon-blue);
+    background-color: #1a202e;
+    box-shadow: 0 0 15px rgba(0, 242, 254, 0.15);
+}
+
+.input-group small {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--text-dim);
+    margin-top: 5px;
+}
+
+/* Checkbox & Links */
+.terms-checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 22px 0;
+}
+
+.terms-checkbox input {
+    margin-top: 3px;
+    accent-color: var(--neon-blue);
+}
+
+.terms-checkbox label {
+    font-size: 0.85rem;
+    color: var(--text-dim);
+    line-height: 1.4;
+}
+
+.terms-checkbox a, .form-footer a {
+    color: var(--neon-blue);
+    text-decoration: none;
+}
+
+.terms-checkbox a:hover, .form-footer a:hover {
+    text-decoration: underline;
+}
+
+/* Submit Button */
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    background: var(--text-pure);
+    color: var(--bg-universe);
+    border: none;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: all 0.2s ease;
+}
+
+.submit-btn:hover {
+    background: var(--neon-blue);
+    box-shadow: 0 0 20px rgba(0, 242, 254, 0.4);
+    transform: translateY(-1px);
+}
+
+.submit-btn i {
+    font-size: 0.9rem;
+}
+
+.form-footer {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 0.9rem;
+    color: var(--text-dim);
+}
+
+/* Responsive optimization */
+@media (max-width: 768px) {
+    .brand-side { display: none; }
+    .main-container { max-width: 450px; height: auto; }
+    .form-side { padding: 40px 30px; }
+}

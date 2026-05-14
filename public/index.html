@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Dark Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="ambient-glow-1"></div>
+    <div class="ambient-glow-2"></div>
+
+    <div class="main-container">
+        <div class="brand-side">
+            <div class="brand-logo">
+                <div class="logo-dot"></div>
+                <span>VALO.CORE</span>
+            </div>
+            <div class="brand-text">
+                <h2>Welcome to the shadow side of tech.</h2>
+                <p>Access hyper-fast tools, premium telemetry charts, and secure cloud environments instantly.</p>
+            </div>
+            <div class="brand-footer">
+                <p>System Status: <span class="status-online">● Optimal</span></p>
+            </div>
+        </div>
+
+        <div class="form-side">
+            <div class="form-header">
+                <h1>Create Account</h1>
+                <p>Get started with your developer sandbox access.</p>
+            </div>
+
+            <form id="signupForm">
+                <div class="input-group">
+                    <label for="name">Username</label>
+                    <div class="input-wrapper">
+                        <i class="fa-regular fa-user"></i>
+                        <input type="text" id="name" placeholder="cyber_architect" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Secure Email</label>
+                    <div class="input-wrapper">
+                        <i class="fa-regular fa-envelope"></i>
+                        <input type="email" id="email" placeholder="dev@valo-core.io" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Master Password</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password" id="password" placeholder="••••••••" required>
+                    </div>
+                    <small>Requires 8+ characters with a symbol</small>
+                </div>
+
+                <div class="terms-checkbox">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">I verify that I accept the <a href="#">Node Guidelines</a> and encrypted protocol agreements.</label>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <span>Initialize Terminal Access</span>
+                    <i class="fa-solid fa-terminal"></i>
+                </button>
+            </form>
+
+            <div class="form-footer">
+                Already registered? <a href="#">Bypass to login</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
